@@ -36,6 +36,11 @@ I'm looking for opportunities where I can apply my AI/ML and analytical skills o
 
 `Python` `Pandas` `Scikit-learn` `Matplotlib`
 
+### [MyCrushPDF](https://mycrushpdf.com/)
+A free browser-based PDF toolkit for merging, splitting, compressing, editing, and converting documents. Selected files are processed in the browser and saved locally.
+
+`JavaScript` `PDF.js` `Firebase Hosting`
+
 ## 🛠️ Tech Stack
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
