@@ -26,6 +26,11 @@ I'm looking for opportunities where I can apply my AI/ML and analytical skills o
 
 ## 🚀 Featured Projects
 
+### [EvalFlips](https://github.com/navdeepkaiml-hub/evalflips)
+Compare two AI evaluation runs locally, find cases that broke, and see how much a change in traffic mix could erase a gain. [Try the live demo](https://navdeepkaiml-hub.github.io/evalflips/) or [read the six digits two classifiers disagreed on](https://navdeepkaiml-hub.github.io/evalflips/challenge.html).
+
+`JavaScript` `Node.js` `GitHub Actions` `MIT`
+
 ### 🩸 [Safe Blood Typing](https://github.com/navdeepkaiml-hub/safe-bloodtyping)
 [One line on the problem: e.g. what input it takes and what it predicts.] Built with [model/approach], evaluated on [dataset] with [metric, e.g. accuracy / F1 / recall]. Focus on [what "safe" means here: e.g. minimizing dangerous misclassifications].
 
